@@ -303,8 +303,6 @@ a {
   gap: 24px;
   margin: 0 16px;
   flex-wrap: wrap;
-  justify-content: center;
-  justify-content: space-between;
 }
 
 .social-links __item {
@@ -359,10 +357,10 @@ a {
     0px 2px 1px 0px #2e2f4214,
     0px 1px 1px 0px #2e2f4229,
     0px 1px 6px 0px #2e2f4214;
+}
 
-  .portfolio-list__overlay {
-    transform: translateY(0%);
-  }
+.portfolio-list__item:hover .portfolio-list__overlay {
+  transform: translateY(0%);
 }
 
 .portfolio-list__content {
