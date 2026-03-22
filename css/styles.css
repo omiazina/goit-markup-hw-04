@@ -299,6 +299,7 @@ a {
 
 .social-links {
   display: flex;
+  justify-content: center;
   gap: 24px;
   margin: 0 16px;
   flex-wrap: wrap;
@@ -360,7 +361,7 @@ a {
     0px 1px 6px 0px #2e2f4214;
 
   .portfolio-list__overlay {
-    transform: translateX(0);
+    transform: translateY(0%);
   }
 }
 
